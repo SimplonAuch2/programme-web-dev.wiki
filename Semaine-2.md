@@ -1,8 +1,12 @@
-Semaine 2: Lundi 4 Juin
+_Semaine 2: Lundi 4 Juin_
 
-Introduction à JavaScript
+_Matin: Code Combat_
+_Après-midi: Introduction à JavaScript_
 
-Description:  
+**Nombre mystère**
+
+Description:
+
 Le « Nombre mystère » consiste à demander, à un meneur de jeu (l'ordinateur), un entier compris
 entre 0 et 100 (nombre mystère), puis à demander au joueur (qui n’a pas vu le nombre)
 de le deviner en faisant une suite de propositions. A chaque proposition du joueur,
