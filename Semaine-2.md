@@ -1,5 +1,6 @@
-_Semaine 2: 
-Lundi 4 Juin_
+**_Semaine 2: **
+
+Lundi 4 Juin:_
 * _Matin: Code Combat_
 
 * _Après-midi: Introduction à JavaScript_
