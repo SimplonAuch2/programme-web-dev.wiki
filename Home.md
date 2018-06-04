@@ -1,4 +1,1 @@
-Welcome to the programme-web-dev wiki!
-
-
-Semaine 2: Introduction à JavaScript
+**[Semaine 2 (Prairie)](https://github.com/SimplonAuch2/programme-web-dev/wiki/Semaine-2)**
