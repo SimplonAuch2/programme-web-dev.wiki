@@ -1,9 +1,9 @@
 # Semaine 2: 
 
-_Lundi 4 Juin:_
+_Lundi 4 Juin: Introduction à JavaScript_
  * _Matin: Code Combat_
 
- * _Après-midi: Introduction à JavaScript_
+ * _Après-midi: Nombre Mystère_
 
 ### Nombre mystère
 
