@@ -1,7 +1,7 @@
 # Semaine 1:
 
-Jeudi 31 Mai: 
-* Introduction Bash / Git
+_Jeudi 31 Mai:_
+* _Introduction Bash / Git_
 
 ### Bash
 
