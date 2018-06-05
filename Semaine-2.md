@@ -1,6 +1,6 @@
 # Semaine 2: 
 
-_Lundi 4 Juin: Introduction à JavaScript_
+## _Lundi 4 Juin: Introduction à JavaScript_
  * _Matin: Code Combat_
 
  * _Après-midi: Nombre Mystère_
@@ -17,3 +17,29 @@ A chaque proposition du joueur, l’algorithme répond par « Trop petit » ou �
 trouver. 
 
 Le meneur de jeu ainsi que le joueur sont sensés donner des nombres compris entre 0 et 100.
+
+
+## _Mardi 5 Juin: Introduction à jQuery_
+ * _FizzBuzz_
+
+
+### Fizzbuzz
+
+
+**Rules**
+
+* print "fizz" if the integer is a multiple of 3 (and not a multiple of 5)
+* print "buzz" if the integer is a multiple of 5 (and not a multiple of 3)
+* print "fizzbuzz" if the integer is a multiple of 3 and 5
+* print the number if the integer is not a multiple of 3 or 5
+
+**Examples**
+
+* fizzbuzz(2) => 2
+* fizzbuzz(5) => "buzz"
+* fizzbuzz(6) => "fizz"
+* fizzbuzz(11) => 11
+* fizzbuzz(30) => "fizzbuzz"
+
+GO, GO, GO!
+May the force be with you !
