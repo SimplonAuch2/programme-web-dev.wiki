@@ -32,7 +32,7 @@ Afficher les status:
 * git status
 
 Ajouter un nouveaux fichier/dossier:
-* git add
+* git add [nom du fichier]
 
 Faire un commit:
 * git commit
