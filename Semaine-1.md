@@ -26,10 +26,7 @@ Initialiser git:
 * git init
 
 Ajouter une connexion:
-* git remote add origin
-
-Afficher les différentes connexions:
-* git remote -v
+* git remote add origin [lien du repo]
 
 Afficher les status:
 * git status
